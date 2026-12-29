@@ -1,4 +1,3 @@
-# customer-churn-analytics
 # End-to-End Customer Churn Prediction & Analytics
 
 An end-to-end data analytics and machine learning project analyzing the **Telco Customer Churn** dataset (7,043 records) using **MySQL**, **Python (Pandas, NumPy, Matplotlib, Seaborn)**, and **Scikit-learn**.
